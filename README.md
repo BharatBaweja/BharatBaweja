@@ -4,10 +4,10 @@ Software engineer who likes building practical tools: backend services, small de
 
 ### What I work with
 
-**Languages:** Java · Python · Swift · SQL
-**Backend:** Spring Boot · Flask · REST APIs
-**Apps:** macOS (AppKit, SwiftUI)
-**ML:** scikit-learn · Keras / TensorFlow · OpenCV · pandas
+- **Languages:** Java · Python · Swift · SQL
+- **Backend:** Spring Boot · Flask · REST APIs
+- **Apps:** macOS (AppKit, SwiftUI)
+- **ML:** scikit-learn · Keras / TensorFlow · OpenCV · pandas
 
 ### Featured projects
 
